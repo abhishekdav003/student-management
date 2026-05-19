@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Manager</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      background: #f2f2f2;
+      padding: 30px;
+    }
+
+    .container {
+      width: 400px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      box-sizing: border-box;
+    }
+
+    button {
+      padding: 8px 15px;
+      margin-top: 10px;
+      border: none;
+      cursor: pointer;
+      color: white;
+      border-radius: 5px;
+    }
+
+    .add-btn {
+      background: blue;
+    }
+
+    .edit-btn {
+      background: green;
+    }
+
+    .delete-btn {
+      background: red;
+    }
+
+    .student {
+      background: #ececec;
+      padding: 10px;
+      margin-top: 15px;
+      border-radius: 5px;
+    }
+
+    .count {
+      text-align: center;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>Student Manager</h1>
+
+    <input type="text" id="name" placeholder="Enter Name">
+
+    <input type="text" id="mobile" placeholder="Enter Mobile">
+
+    <input type="text" id="address" placeholder="Enter Address">
+
+    <button class="add-btn" onclick="saveStudent()">
+      Save Student
+    </button>
+
+    <div class="count">
+      Total Students: <span id="total">0</span>
+    </div>
+
+    <div id="studentList"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
